@@ -1,0 +1,6 @@
+node_modules/
+.env
+dist/
+server/storage/jobs/*
+!server/storage/jobs/.gitkeep
+.DS_Store
